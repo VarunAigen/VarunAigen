@@ -20,7 +20,16 @@
 
 ## Summary
 
-**Varun S** (`@VarunAigen`) — **AI & Data Science Undergraduate | Full Stack AI Developer | AI/ML Engineer** based in **Salem, Tamil Nadu, India**. Experienced in Data Structures, Algorithms, Object-Oriented Programming, Machine Learning, and building scalable real-time AI platforms, REST APIs, and distributed applications.
+<table>
+  <tr>
+    <td width="150" align="center" valign="middle">
+      <img src="./assets/profile.jpg" width="130" alt="Varun S" />
+    </td>
+    <td valign="middle">
+      <strong>Varun S</strong> (<code>@VarunAigen</code>) — <strong>AI &amp; Data Science Undergraduate | Full Stack AI Developer | AI/ML Engineer</strong> based in <strong>Salem, Tamil Nadu, India</strong>. Experienced in Data Structures, Algorithms, Object-Oriented Programming, Machine Learning, and building scalable real-time AI platforms, REST APIs, and distributed applications.
+    </td>
+  </tr>
+</table>
 
 ---
 
