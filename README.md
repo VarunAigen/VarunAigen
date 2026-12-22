@@ -7,6 +7,10 @@
 </div>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=FB7185&center=true&vCenter=true&width=760&lines=AI+%26+Data+Science+Undergraduate+%7C+KPRIET+(CGPA+8.16);Full+Stack+AI+Developer+%7C+LLM+Pipelines+%26+Multi-Tenant+RAG;NVIDIA+CUDA+%C2%B7+NPTEL+Cyber+Security+%26+Cloud+Elite" alt="Typing SVG" />
+</p>
+
+<p align="center">
   <a href="#summary">Summary</a> ·
   <a href="#professional-experience">Experience</a> ·
   <a href="#education">Education</a> ·
@@ -16,17 +20,21 @@
   <a href="#connect">Connect</a>
 </p>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
+</p>
 
 ## Summary
 
 <table>
   <tr>
-    <td width="150" align="center" valign="middle">
-      <img src="./assets/profile.jpg" width="130" alt="Varun S" />
+    <td width="64%" valign="middle">
+      <strong>Varun S</strong> (<code>@VarunAigen</code>) — <strong>AI &amp; Data Science Undergraduate | Full Stack AI Developer | AI/ML Engineer</strong> based in <strong>Salem, Tamil Nadu, India</strong>.
+      <br/><br/>
+      Experienced in Data Structures, Algorithms, Object-Oriented Programming, Machine Learning, and building scalable real-time AI platforms, REST APIs, multi-tenant RAG pipelines, and distributed applications.
     </td>
-    <td valign="middle">
-      <strong>Varun S</strong> (<code>@VarunAigen</code>) — <strong>AI &amp; Data Science Undergraduate | Full Stack AI Developer | AI/ML Engineer</strong> based in <strong>Salem, Tamil Nadu, India</strong>. Experienced in Data Structures, Algorithms, Object-Oriented Programming, Machine Learning, and building scalable real-time AI platforms, REST APIs, and distributed applications.
+    <td width="36%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" width="100%" alt="Developer Coding GIF" />
     </td>
   </tr>
 </table>
@@ -53,6 +61,16 @@
 
 ## Technical Skills
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,fastapi,nodejs,express,tailwind,pytorch,sklearn,docker,firebase,mongodb,sqlite,git,figma&perline=9&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,fastapi,nodejs,express,tailwind,pytorch,sklearn,docker,firebase,mongodb,sqlite,git,figma&perline=9&theme=light">
+    <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,fastapi,nodejs,express,tailwind,pytorch,sklearn,docker,firebase,mongodb,sqlite,git,figma&perline=9&theme=dark" alt="Skills Banner" />
+  </picture>
+</p>
+
+<br/>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./bento-dark.svg">
@@ -66,7 +84,7 @@
 | Domain | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | `Python` · `Java` · `C++` · `SQL` · `JavaScript` · `TypeScript` · `Dart` · `HTML & CSS` |
-| **AI / Machine Learning** | `PyTorch (GAT)` · `LangChain` · `OpenAI API` · `Groq (Llama 3.3)` · `Sentence-Transformers` · `HuggingFace` · `Scikit-learn` · `Pandas` · `NumPy` · `SHAP` · `Optuna` · `NLP` · `Sentiment Analysis` |
+| **AI / Machine Learning** | `PyTorch (GAT)` · `LangChain` · `OpenAI API` · `Groq (Llama 3.3)` · `Sentence-Transformers` · `HuggingFace` · `Scikit-learn` · `Pandas` · `NumPy` · `SHAP` · `Optuna` · `NLP` |
 | **Development** | `FastAPI` · `React.js` · `Vite` · `Node.js` · `Express.js` · `Tailwind CSS` · `Bootstrap` · `ASP.NET` · `Streamlit` · `Flutter` · `Chrome Extension (MV3)` · `REST APIs` |
 | **Databases & Cloud** | `ChromaDB` · `SQLite` · `Firebase` · `MongoDB` · `SQL Server` · `Cloud Computing` · `Distributed Computing` · `Docker` |
 | **Security & Tooling** | `Threat Analysis` · `Risk Mitigation` · `Git` · `GitHub` · `Figma` |
@@ -114,7 +132,7 @@ flowchart LR
 
 ### 2. [TechAssist-AI](https://github.com/VarunAigen/TechAssist-AI) — Enterprise RAG Knowledge Assistant
 
-Created a multi-tenant RAG platform using FastAPI and React, allowing non-technical Business Development Reps to query complex corporate knowledge bases (PDFs, DOCX, Markdown) in real-time via an isolated ChromaDB vector search pipeline.
+Multi-tenant RAG platform using FastAPI and React, allowing Business Development Reps to query corporate knowledge bases (PDFs, DOCX, Markdown) in real-time via an isolated ChromaDB vector search pipeline.
 
 **Stack:** `React` · `Vite` · `FastAPI` · `Python` · `ChromaDB` · `Llama 3.3 (Groq API)` · `Sentence-Transformers` · `SQLite` · `JWT Auth`
 
@@ -133,7 +151,7 @@ flowchart LR
 
 ### 3. [DreamRole](https://github.com/VarunAigen/DreamRole-skillgap-analysis) — Student Skill Alignment Platform
 
-Developed a web platform ([Live App](https://dream-role-skillgap-analysis.vercel.app)) to review student resumes and find skill gaps for chosen job roles, using AI for skill extraction and role comparison with Node.js and the OpenAI API.
+Web platform ([Live App](https://dream-role-skillgap-analysis.vercel.app)) that reviews student resumes, extracts skills, and aligns candidates against curated job-role competencies using Node.js and the OpenAI API.
 
 **Stack:** `React.js` · `Tailwind CSS` · `Node.js` · `Express.js` · `Firebase` · `OpenAI API` · `pdf-parse` · `Multer` · `Puppeteer`
 
@@ -150,7 +168,7 @@ flowchart LR
 
 ### 4. PathFinder-CP — Multi-Platform CP Diagnostic & Proctoring Engine
 
-Created a unified coding diagnostic platform aggregating LeetCode and Codeforces progress via AI models, paired with a Chrome extension featuring anti-cheat telemetry and vector-based Socratic guidance without code spoilers.
+Unified coding diagnostic platform aggregating LeetCode and Codeforces progress via AI models, paired with a Chrome extension featuring anti-cheat telemetry and vector-based Socratic guidance without code spoilers.
 
 **Stack:** `Python` · `FastAPI` · `React.js` · `Vite` · `PyTorch (GAT)` · `ChromaDB` · `SQLite` · `Chrome Extension (MV3)` · `Tailwind CSS`
 
@@ -172,7 +190,7 @@ flowchart LR
   </a>
 </p>
 
-A MERN operations workspace connecting service ownership, release deployments, and active incident triage timelines in one authenticated interface.
+MERN operations workspace connecting service ownership, release deployments, and active incident triage timelines in one authenticated interface.
 
 **Stack:** `MongoDB` · `Express.js` · `React.js` · `Node.js`
 
@@ -221,11 +239,23 @@ flowchart LR
 
 ---
 
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./dist/github-contribution-grid-snake-light.svg">
+    <img src="./dist/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%">
+  </picture>
+</div>
+
+---
+
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/VarunAigen"><img src="https://img.shields.io/badge/GitHub-VarunAigen-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://varunaigen.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:varun1973s@gmail.com"><img src="https://img.shields.io/badge/Email-varun1973s%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.instagram.com/v_a_r_u_n__.17/"><img src="https://img.shields.io/badge/Instagram-@v__a__r__u__n____.17-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://github.com/VarunAigen"><img src="https://img.shields.io/badge/GitHub-VarunAigen-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://varunaigen.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:varun1973s@gmail.com"><img src="https://img.shields.io/badge/Email-varun1973s%40gmail.com-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.instagram.com/v_a_r_u_n__.17/"><img src="https://img.shields.io/badge/Instagram-@v__a__r__u__n____.17-FB7185?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
