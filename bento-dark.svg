@@ -1,38 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1180" height="296" viewBox="0 0 1180 296"
-     role="img" aria-label="Varun S — Glassmorphic Red 3D Repository Language Breakdown and Engineering Stack">
+     role="img" aria-label="Varun S — Repository Language Breakdown and Engineering Stack">
   <defs>
     <linearGradient id="bBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#14060B"/>
-      <stop offset="55%" stop-color="#260914"/>
-      <stop offset="100%" stop-color="#170B22"/>
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#161B2E"/>
+      <stop offset="100%" stop-color="#1A132B"/>
     </linearGradient>
     <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#1E0A14" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#161B2E" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.14"/>
     </linearGradient>
     <linearGradient id="glassRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
-      <stop offset="45%" stop-color="#FB7185" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.45"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.60"/>
+      <stop offset="50%" stop-color="#F43F5E" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.50"/>
     </linearGradient>
     <radialGradient id="bOrb1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="bOrb2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
     <filter id="softShadow" x="-8%" y="-8%" width="118%" height="118%">
-      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.50"/>
     </filter>
-    <clipPath id="bClip">
-      <rect x="0" y="0" width="1180" height="296" rx="20"/>
-    </clipPath>
-    <clipPath id="barClip">
-      <rect x="56" y="104" width="476" height="15" rx="7.5"/>
-    </clipPath>
+    <clipPath id="bClip"><rect x="0" y="0" width="1180" height="296" rx="20"/></clipPath>
+    <clipPath id="barClip"><rect x="56" y="104" width="476" height="15" rx="7.5"/></clipPath>
   </defs>
 
   <g clip-path="url(#bClip)">
@@ -40,42 +36,17 @@
     <circle cx="280" cy="148" r="220" fill="url(#bOrb1)"/>
     <circle cx="880" cy="148" r="230" fill="url(#bOrb2)"/>
 
-    <!-- Left Glass 3D Bento Card -->
-    <rect x="33" y="29" width="534" height="244" rx="16" fill="#4C0D1E" fill-opacity="0.45" stroke="#F43F5E" stroke-opacity="0.35" stroke-width="1"/><g filter="url(#softShadow)"><rect x="26" y="22" width="534" height="244" rx="16" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1.3"/></g><line x1="42" y1="23" x2="544" y2="23" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="56" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#FB7185">
-      REPOSITORY LANGUAGES // 15 PUBLIC REPOS
-    </text>
-    <text x="56" y="82" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FDA4AF">
-      Primary language distribution across github.com/VarunAigen
-    </text>
+    <rect x="33" y="29" width="534" height="244" rx="16" fill="#1F2937" fill-opacity="0.60" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1"/><g filter="url(#softShadow)"><rect x="26" y="22" width="534" height="244" rx="16" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1.3"/></g><line x1="42" y1="23" x2="544" y2="23" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="1.2"/>
+    <text x="56" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#F43F5E">REPOSITORY LANGUAGES // 15 PUBLIC REPOS</text>
+    <text x="56" y="82" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#CBD5E1">Primary language distribution across github.com/VarunAigen</text>
+    <rect x="56" y="107" width="476" height="15" rx="7.5" fill="#1F2937" fill-opacity="0.60"/>
+    <g clip-path="url(#barClip)"><rect x="56.0" y="104" width="190.4" height="15" fill="#F43F5E" rx="2"/><rect x="246.4" y="104" width="126.9" height="15" fill="#38BDF8" rx="2"/><rect x="373.3" y="104" width="63.5" height="15" fill="#FB923C" rx="2"/><rect x="436.8" y="104" width="31.7" height="15" fill="#A855F7" rx="2"/><rect x="468.5" y="104" width="31.7" height="15" fill="#10B981" rx="2"/><rect x="500.3" y="104" width="31.7" height="15" fill="#EC4899" rx="2"/></g>
+    <circle cx="62" cy="152" r="5" fill="#F43F5E"/><text x="76" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">HTML / CSS</text><text x="186" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#CBD5E1">6 repos (40.0%)</text><circle cx="314" cy="152" r="5" fill="#38BDF8"/><text x="328" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Python</text><text x="438" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#CBD5E1">4 repos (26.7%)</text><circle cx="62" cy="184" r="5" fill="#FB923C"/><text x="76" y="188" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">JavaScript</text><text x="186" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#CBD5E1">2 repos (13.3%)</text><circle cx="314" cy="184" r="5" fill="#A855F7"/><text x="328" y="188" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">TypeScript</text><text x="438" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#CBD5E1">1 repos (6.7%)</text><circle cx="62" cy="216" r="5" fill="#10B981"/><text x="76" y="220" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Dart</text><text x="186" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#CBD5E1">1 repos (6.7%)</text><circle cx="314" cy="216" r="5" fill="#EC4899"/><text x="328" y="220" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Jupyter</text><text x="438" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#CBD5E1">1 repos (6.7%)</text>
 
-    <rect x="56" y="107" width="476" height="15" rx="7.5" fill="#4C0D1E" fill-opacity="0.45"/>
-    <g clip-path="url(#barClip)">
-      <rect x="56.0" y="104" width="190.4" height="15" fill="#FB7185" rx="2"/>
-      <rect x="246.4" y="104" width="126.9" height="15" fill="#22D3EE" rx="2"/>
-      <rect x="373.3" y="104" width="63.5" height="15" fill="#FB923C" rx="2"/>
-      <rect x="436.8" y="104" width="31.7" height="15" fill="#A855F7" rx="2"/>
-      <rect x="468.5" y="104" width="31.7" height="15" fill="#EF4444" rx="2"/>
-      <rect x="500.3" y="104" width="31.7" height="15" fill="#EC4899" rx="2"/>
-    </g>
-    <circle cx="62" cy="152" r="5" fill="#FB7185"/><text x="76" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#FFF5F6">HTML / CSS</text><text x="186" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#FDA4AF">6 repos (40.0%)</text>
-      <circle cx="314" cy="152" r="5" fill="#22D3EE"/><text x="328" y="156" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#FFF5F6">Python</text><text x="438" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#FDA4AF">4 repos (26.7%)</text>
-      <circle cx="62" cy="184" r="5" fill="#FB923C"/><text x="76" y="188" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#FFF5F6">JavaScript</text><text x="186" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#FDA4AF">2 repos (13.3%)</text>
-      <circle cx="314" cy="184" r="5" fill="#A855F7"/><text x="328" y="188" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#FFF5F6">TypeScript</text><text x="438" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#FDA4AF">1 repos (6.7%)</text>
-      <circle cx="62" cy="216" r="5" fill="#EF4444"/><text x="76" y="220" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#FFF5F6">Dart</text><text x="186" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#FDA4AF">1 repos (6.7%)</text>
-      <circle cx="314" cy="216" r="5" fill="#EC4899"/><text x="328" y="220" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#FFF5F6">Jupyter</text><text x="438" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#FDA4AF">1 repos (6.7%)</text>
-
-    <!-- Right Glass 3D Bento Card -->
-    <rect x="593" y="29" width="562" height="244" rx="16" fill="#4C0D1E" fill-opacity="0.45" stroke="#F43F5E" stroke-opacity="0.35" stroke-width="1"/><g filter="url(#softShadow)"><rect x="586" y="22" width="562" height="244" rx="16" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1.3"/></g><line x1="602" y1="23" x2="1132" y2="23" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="615" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#22D3EE">
-      ENGINEERING ARCHITECTURE // CORE STACK
-    </text>
-    <text x="615" y="78" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#FDA4AF">
-      Technologies across AI, full-stack, and security systems
-    </text>
-    <rect x="619" y="99" width="504" height="46" rx="10" fill="#4C0D1E" fill-opacity="0.45"/><rect x="615" y="96" width="504" height="46" rx="10" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1"/><rect x="615" y="96" width="5" height="46" rx="2" fill="#FB7185"/><text x="634" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#FB7185">AI / ML &amp; LLMs</text><text x="634" y="132" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#FFE4E6">PyTorch (GAT) · LangChain · OpenAI · Groq · ChromaDB · SHAP</text>
-      <rect x="619" y="157" width="504" height="46" rx="10" fill="#4C0D1E" fill-opacity="0.45"/><rect x="615" y="154" width="504" height="46" rx="10" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1"/><rect x="615" y="154" width="5" height="46" rx="2" fill="#22D3EE"/><text x="634" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#22D3EE">FULL STACK WEB</text><text x="634" y="190" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#FFE4E6">FastAPI · React.js · Node.js · Express.js · Tailwind · ASP.NET</text>
-      <rect x="619" y="215" width="504" height="46" rx="10" fill="#4C0D1E" fill-opacity="0.45"/><rect x="615" y="212" width="504" height="46" rx="10" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1"/><rect x="615" y="212" width="5" height="46" rx="2" fill="#A855F7"/><text x="634" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#A855F7">CLOUD &amp; SECURITY</text><text x="634" y="248" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#FFE4E6">Docker · Firebase · SQLite · MongoDB · Threat Analysis</text>
+    <rect x="593" y="29" width="562" height="244" rx="16" fill="#1F2937" fill-opacity="0.60" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1"/><g filter="url(#softShadow)"><rect x="586" y="22" width="562" height="244" rx="16" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1.3"/></g><line x1="602" y1="23" x2="1132" y2="23" stroke="#FFFFFF" stroke-opacity="0.50" stroke-width="1.2"/>
+    <text x="615" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#38BDF8">ENGINEERING ARCHITECTURE // CORE STACK</text>
+    <text x="615" y="78" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#CBD5E1">Technologies across AI, full-stack, and security systems</text>
+    <rect x="619" y="99" width="504" height="46" rx="10" fill="#1F2937" fill-opacity="0.60"/><rect x="615" y="96" width="504" height="46" rx="10" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1"/><rect x="615" y="96" width="5" height="46" rx="2" fill="#F43F5E"/><text x="634" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#F43F5E">AI / ML &amp; LLMs</text><text x="634" y="132" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#E2E8F0">PyTorch (GAT) · LangChain · OpenAI · Groq · ChromaDB · SHAP</text><rect x="619" y="157" width="504" height="46" rx="10" fill="#1F2937" fill-opacity="0.60"/><rect x="615" y="154" width="504" height="46" rx="10" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1"/><rect x="615" y="154" width="5" height="46" rx="2" fill="#38BDF8"/><text x="634" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#38BDF8">FULL STACK WEB</text><text x="634" y="190" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#E2E8F0">FastAPI · React.js · Node.js · Express.js · Tailwind · ASP.NET</text><rect x="619" y="215" width="504" height="46" rx="10" fill="#1F2937" fill-opacity="0.60"/><rect x="615" y="212" width="504" height="46" rx="10" fill="url(#glassGrad)" stroke="url(#glassRim)" stroke-width="1"/><rect x="615" y="212" width="5" height="46" rx="2" fill="#A855F7"/><text x="634" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#A855F7">CLOUD &amp; SECURITY</text><text x="634" y="248" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#E2E8F0">Docker · Firebase · SQLite · MongoDB · Threat Analysis</text>
 
     <rect x="0.5" y="0.5" width="1179" height="295" rx="20" fill="none" stroke="url(#glassRim)" stroke-width="1.2"/>
   </g>

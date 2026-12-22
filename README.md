@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=FB7185&center=true&vCenter=true&width=760&lines=AI+%26+Data+Science+Undergraduate+%7C+KPRIET+(CGPA+8.16);Full+Stack+AI+Developer+%7C+LLM+Pipelines+%26+Multi-Tenant+RAG;NVIDIA+CUDA+%C2%B7+NPTEL+Cyber+Security+%26+Cloud+Elite" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=F43F5E&center=true&vCenter=true&width=760&lines=AI+%26+Data+Science+Undergraduate+%7C+KPRIET+(CGPA+8.16);Full+Stack+AI+Developer+%7C+LLM+Pipelines+%26+Multi-Tenant+RAG;NVIDIA+CUDA+%C2%B7+NPTEL+Cyber+Security+%26+Cloud+Elite" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -254,8 +254,8 @@ flowchart LR
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/VarunAigen"><img src="https://img.shields.io/badge/GitHub-VarunAigen-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://varunaigen.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:varun1973s@gmail.com"><img src="https://img.shields.io/badge/Email-varun1973s%40gmail.com-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.instagram.com/v_a_r_u_n__.17/"><img src="https://img.shields.io/badge/Instagram-@v__a__r__u__n____.17-FB7185?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://github.com/VarunAigen"><img src="https://img.shields.io/badge/GitHub-VarunAigen-F43F5E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://varunaigen.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:varun1973s@gmail.com"><img src="https://img.shields.io/badge/Email-varun1973s%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.instagram.com/v_a_r_u_n__.17/"><img src="https://img.shields.io/badge/Instagram-@v__a__r__u__n____.17-10B981?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>

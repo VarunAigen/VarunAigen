@@ -20,13 +20,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate crimson contribution snake SVGs
+      - name: Generate prism & pearl contribution snake SVGs
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#EF4444&color_dots=#161b22,#450a0a,#7f1d1d,#dc2626,#ef4444
-            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=#DC2626&color_dots=#f3f4f6,#fee2e2,#fca5a5,#ef4444,#b91c1c
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#F43F5E&color_dots=#161b22,#3b0764,#6d28d9,#0284c7,#38bdf8
+            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=#2563EB&color_dots=#f1f5f9,#dbeafe,#93c5fd,#f43f5e,#ef4444
 
       - name: Commit and push snake SVGs
         uses: stefanzweifel/git-auto-commit-action@v5
